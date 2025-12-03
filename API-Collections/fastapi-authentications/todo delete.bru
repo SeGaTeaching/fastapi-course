@@ -1,0 +1,15 @@
+meta {
+  name: todo delete
+  type: http
+  seq: 7
+}
+
+delete {
+  url: http://127.0.0.1:8000/todos/3
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdXNhbm5lIiwiZXhwIjoxNzY0NzYwMjQyfQ.RqWz2ISMxzVZ4PDEOJlPLlsom1hoF_SKkjW2lFCmiuk
+}

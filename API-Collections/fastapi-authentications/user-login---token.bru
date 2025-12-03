@@ -1,0 +1,16 @@
+meta {
+  name: user login -> token
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://127.0.0.1:8000/login
+  body: formUrlEncoded
+  auth: none
+}
+
+body:form-urlencoded {
+  username: erika
+  password: erika123
+}
